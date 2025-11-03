@@ -1,0 +1,115 @@
+# Build directories
+build/
+out/
+bin/
+*.exe
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+*.cmake
+!CMakeLists.txt
+cmake-build-debug/
+cmake-build-release/
+
+# Compiler outputs
+*.o
+*.obj
+*.a
+*.lib
+*.dll
+*.so
+*.dylib
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Log files
+*.log
+logs/
+
+# Configuration files (except templates)
+config/*.json
+!config/*_config.json.example
+
+# Temporary files
+temp/
+tmp/
+*.tmp
+
+# Coverage reports
+*.gcda
+*.gcno
+*.gcov
+coverage/
+
+# Documentation
+docs/_build/
+*.aux
+*.toc
+
+# Package files
+*.deb
+*.rpm
+*.tar.gz
+*.zip
+
+# Dependencies
+deps/
+third_party/
+
+# Unit test outputs
+_test_results/
+*.xml
+*.junit
+
+# Profiling data
+*.prof
+gmon.out
+
+# Precompiled headers
+*.gch
+*.pch
+
+# Backup files
+*.bak
+*.backup
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# macOS
+*.dSYM/
+
+# Windows
+*.user
+*.aps
+*.ncb
+*.opensdf
+*.sdf
+*.suo
+*.vs/
+Win32/
+x64/
+
+# Qt Creator
+*.autosave
+*.pro.user
+*.pro.user.*

@@ -1,0 +1,23 @@
+{
+  "bootstrap_config" : {
+    "address": "203.0.113.42",
+    "port": 8888,
+    "max_peers": 1000,
+    "cleanup_interval_seconds": 60,
+    "peer_timeout_seconds": 300
+  },
+  "log_config" : {
+
+  },
+  "peer_config" : {
+    "bootstrap_nodes": [
+      {"address": "203.0.113.42", "port": 8888}
+    ],
+    "listen_port": 0,
+    "announce_interval_seconds": 30,
+    "peer_exchange_interval_seconds": 60,
+    "max_neighbors": 50,
+    "search_ttl": 5,
+    "peer_timeout_seconds": 180
+  }
+}
